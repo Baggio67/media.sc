@@ -1,8 +1,8 @@
 {
-  "version": "1.0.2 Pro",
-  "bot_version": "3.4.0",
-  "updated_at": "2026-12-13T17:16:00Z",
-  "notes": "Fix validation cles Netlify (retry 3x, auto-activate UNUSED, grace hors-ligne PR-KEY2), fix /start HTTP 403 et pagination rapide AFree Bot",
+  "version": "1.0.3 Pro",
+  "bot_version": "3.4.1",
+  "updated_at": "2026-12-15T13:00:00Z",
+  "notes": "Compatibilite mise a jour PR.Social 15/12/2026 (pause maintenance HTTP 503, cookie session, routes /api/tasks)",
   "download_url": "https://github.com/Baggio67/media.sc",
   "bot_raw_url": "https://raw.githubusercontent.com/Baggio67/media.sc/main/bot.py"
 }
